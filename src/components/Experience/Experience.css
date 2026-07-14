@@ -1,0 +1,8 @@
+.job { margin-bottom: 2.2rem; }
+.job-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
+.job-head h3 { font-weight: 400; margin: 0; }
+.job-period { font-family: var(--mono); font-size: 0.78rem; color: var(--text-dim); }
+.job ul { margin: 0.6rem 0 0 0; padding-left: 1.1rem; color: var(--text-dim); line-height: 1.7; }
+.sub-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
+.plain-list { list-style: none; padding: 0; margin: 0.6rem 0 0 0; color: var(--text-dim); line-height: 1.8; font-size: 0.9rem; }
+@media (max-width: 640px) { .sub-grid { grid-template-columns: 1fr; } }

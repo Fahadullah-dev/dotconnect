@@ -1,0 +1,5 @@
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.6rem; }
+.project-card { border: 1px solid var(--line); padding: 1.5rem; background: var(--bg-alt); }
+.project-card h3 { font-weight: 400; margin: 0 0 0.4rem 0; font-size: 1.05rem; }
+.project-stack { font-family: var(--mono); font-size: 0.7rem; color: var(--accent); letter-spacing: 0.04em; }
+.project-card p { color: var(--text-dim); line-height: 1.6; font-size: 0.9rem; margin-top: 0.8rem; }
