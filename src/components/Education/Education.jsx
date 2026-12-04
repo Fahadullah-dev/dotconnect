@@ -2,16 +2,17 @@ import { education } from "../../data/resumeData";
 
 export default function Education() {
   return (
-    <section id="education" className="section">
+    <section id="education" className="section reveal">
       <span className="eyebrow">Education</span>
-      <h2>{education.school}</h2>
-      <p style={{ color: "var(--text-dim)" }}>{education.degree}</p>
-      <p style={{ fontFamily: "var(--mono)", fontSize: "0.8rem", color: "var(--accent)" }}>
-        {education.years} · {education.grad}
-      </p>
-      <div style={{ marginTop: "1.5rem" }}>
-        <span className="eyebrow">Coursework</span>
-        <p style={{ color: "var(--text-dim)" }}>{education.coursework.join(" · ")}</p>
+      <div className="panel edu">
+        <div>
+          <h2>{education.school}</h2>
+          <p className="lede">{education.degree}</p>
+        </div>
+        <p className="edu-years">{education.years}<br />{education.grad}</p>
+        <ul className="chips" aria-label="Coursework">
+          {education.coursework.map((c) => <li key={c}>{c}</li>)}
+        </ul>
       </div>
     </section>
   );

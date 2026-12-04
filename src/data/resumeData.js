@@ -6,8 +6,10 @@ export const profile = {
   email: "fahadullah269@gmail.com",
   linkedin: "https://www.linkedin.com/in/a-fahadullah/",
   github: "https://github.com/Fahadullah-dev",
+  // Drop a square headshot at public/profile.jpg and set this to "profile.jpg".
+  photo: null,
   summary:
-    "AI & Computer Science graduate (Murdoch University Dubai, 2026) building MCP servers and agentic AI workflows for capacity building and workforce intelligence platforms at INNOWORK. Project work spans an exoplanet classifier, an emotion-driven mood board generator, open-source developer tooling, and an award-winning green building AI solution recognised at the Dubai AI Festival. AWS Certified AI Practitioner."
+    "AI & Computer Science graduate building MCP servers and agentic AI workflows for workforce intelligence platforms at INNOWORK in Dubai. Before that: exoplanet classifiers, emotion-driven image synthesis, open-source dev tooling, and an award-winning green building AI."
 };
 
 export const education = {
@@ -69,6 +71,9 @@ export const experience = [
 export const projects = [
   {
     title: "flakelens — Local-First Flaky Test Detector",
+    category: "Open source",
+    figure: "Wilson CI",
+    featured: true,
     stack: "Python, pytest plugin, MCP Server, Statistics",
     description:
       "Open-source tool that finds flaky tests from JUnit XML or TAP history using a Wilson score confidence interval instead of naive failure counts. Runs entirely locally as a pytest plugin, an MCP server, or a Python library — no CI vendor or account needed.",
@@ -76,36 +81,48 @@ export const projects = [
   },
   {
     title: "Lumina — AI-Driven Exoplanet Classification",
+    category: "Machine learning",
+    figure: "30 features",
     stack: "Python, PyTorch, MLP, NASA KOI Data",
     description:
       "Classifies Kepler Objects of Interest (KOIs) from NASA's Exoplanet Archive into CONFIRMED, CANDIDATE, or FALSE POSITIVE categories using a PyTorch-based Multilayer Perceptron trained on 30 astrophysical features."
   },
   {
     title: "Mood Board Generation — Emotion-Driven Image Synthesis",
+    category: "Computer vision",
+    figure: "7 emotions",
     stack: "Python, PyTorch, FER2013, RAFDB, Generative AI",
     description:
       "Fusion model combining FER2013 and RAFDB datasets to recognise 7 facial emotion spectrums, deployed into a pipeline that generates personalised mood boards from facial input. Use cases: mental wellness, retail personalisation, creative design tools."
   },
   {
     title: "Developer Trends Dashboard",
+    category: "Data viz",
+    figure: "8 years",
     stack: "Python, Plotly, Dash, Stack Overflow Data",
     description:
       "Interactive dashboard analysing 8 years of Stack Overflow survey data exploring how COVID-19 reshaped developer work modes, technology adoption, and job satisfaction across 8 hypotheses."
   },
   {
     title: "Al Khudra — AI-Driven Green Building Solution",
+    category: "Award · Dubai AI Festival",
+    figure: "2× winner",
     stack: "AI, Software Engineering, Sustainability",
     description:
       "Two-time award-winning AI-driven software solution for green building, recognised at the Dubai AI Festival. Covered Corporate CSR, Zero Energy Building concepts, and sustainable material passports."
   },
   {
     title: "Humsafar — AI-Powered Public Issue Reporting Platform",
+    category: "Hackathon · IBM",
+    figure: "72 hours",
     stack: "IBM Granite, Generative AI, NLP",
     description:
       "Built during a 72-hour IBM TechXchange Challenge. Users submit complaints via photo, voice, or text; IBM Granite models understand, summarise, prioritise, and route them automatically."
   },
   {
     title: "PennyWise — Student Finance & Financial Literacy App",
+    category: "Award · FinTech",
+    figure: "2nd prize",
     stack: "FinTech, Pitching, Product Development",
     description:
       "A smart solution enabling students to manage finances and build financial literacy. 2nd Prize Winner at the Murdoch University FinTech Elevator Challenge."
@@ -124,3 +141,10 @@ export const leadership = [
 ];
 
 export const languages = ["English (Fluent)", "Tamil (Native)", "Hindi (Fluent)", "Malayalam (Fluent)", "Arabic (Basic)"];
+
+export const stats = [
+  { value: "’24", label: "building AI products at INNOWORK since 2024" },
+  { value: "3", label: "competition awards" },
+  { value: "AWS", label: "Certified AI Practitioner" },
+  { value: "5", label: "spoken languages" }
+];

@@ -1,9 +1,20 @@
-.job { margin-bottom: 2.2rem; }
-.job-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
-.job-head h3 { font-weight: 400; margin: 0; }
-.job-period { font-family: var(--mono); font-size: 0.78rem; color: var(--text-dim); }
-.job ul { margin: 0.6rem 0 0 0; padding-left: 1.1rem; color: var(--text-dim); line-height: 1.7; }
-.sub-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
-.plain-list { list-style: none; padding: 0; margin: 0.6rem 0 0 0; color: var(--text-dim); line-height: 1.8; font-size: 0.9rem; }
-@media (max-width: 640px) { .sub-grid { grid-template-columns: 1fr; } }
-.job-loc { font-family: var(--mono); font-size: 0.72rem; color: var(--text-dim); }
+.timeline { list-style: none; margin: 0; padding: 0 0 0 1.8rem; border-left: 1px solid var(--line-strong); }
+.job { position: relative; padding-bottom: 3rem; }
+.job:last-child { padding-bottom: 0.5rem; }
+.job::before {
+  content: ""; position: absolute; left: calc(-1.8rem - 5px); top: 0.55rem; width: 9px; height: 9px; border-radius: 50%;
+  background: var(--bg); border: 1.5px solid var(--accent);
+}
+.job:first-child::before { background: var(--accent); box-shadow: 0 0 0 5px var(--accent-soft); }
+.job-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.4rem 1rem; align-items: baseline; }
+.job-head h3 { font-weight: 500; font-size: 1.25rem; margin: 0; letter-spacing: -0.01em; }
+.job-at { color: var(--text-dim); font-weight: 350; }
+.job-period { font-family: var(--mono); font-size: 0.76rem; color: var(--text-faint); }
+.job ul { margin: 0.9rem 0 0; padding-left: 1.1rem; color: var(--text-dim); line-height: 1.75; max-width: 75ch; }
+.job ul li::marker { color: var(--accent); }
+.job ul li + li { margin-top: 0.35rem; }
+.sub-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-top: 4.5rem; }
+.plain-list { list-style: none; padding: 0; margin: 0; color: var(--text-dim); font-size: 0.93rem; }
+.plain-list li { padding: 0.8rem 0; border-top: 1px solid var(--line); line-height: 1.55; }
+.plain-list li:first-child { border-top: 0; padding-top: 0.2rem; }
+@media (max-width: 700px) { .sub-grid { grid-template-columns: 1fr; } }
