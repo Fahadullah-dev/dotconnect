@@ -17,5 +17,7 @@
 .nav-links a { text-decoration: none; color: var(--text-dim); letter-spacing: 0.08em; transition: color 0.2s; }
 .nav-links a:hover { color: var(--text); }
 @media (max-width: 640px) {
-  .nav-links { gap: 0.9rem; font-size: 0.7rem; }
+  .nav { padding: 1rem; gap: 1rem; }
+  .nav-links { gap: 0.9rem; font-size: 0.7rem; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
 }

@@ -12,6 +12,11 @@ export default function Projects() {
             <h3>{p.title}</h3>
             <span className="project-stack">{p.stack}</span>
             <p>{p.description}</p>
+            {p.link && (
+              <a className="project-link" href={p.link} target="_blank" rel="noopener noreferrer">
+                View on GitHub →
+              </a>
+            )}
           </article>
         ))}
       </div>

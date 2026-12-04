@@ -3,3 +3,7 @@
 .project-card h3 { font-weight: 400; margin: 0 0 0.4rem 0; font-size: 1.05rem; }
 .project-stack { font-family: var(--mono); font-size: 0.7rem; color: var(--accent); letter-spacing: 0.04em; }
 .project-card p { color: var(--text-dim); line-height: 1.6; font-size: 0.9rem; margin-top: 0.8rem; }
+.project-card { transition: border-color 0.2s; }
+.project-card:hover { border-color: var(--accent); }
+.project-link { font-family: var(--mono); font-size: 0.75rem; color: var(--accent); text-decoration: none; letter-spacing: 0.04em; }
+.project-link:hover { text-decoration: underline; }

@@ -2,3 +2,5 @@
 .footer h2 { font-weight: 400; }
 .footer p { color: var(--text-dim); margin: 0.3rem 0; }
 .footer-note { margin-top: 2rem; font-family: var(--mono); font-size: 0.75rem; color: #555; }
+.footer a { color: var(--text); text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.footer a:hover { color: var(--accent); }

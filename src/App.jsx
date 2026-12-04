@@ -10,11 +10,20 @@ import Education from "./components/Education/Education";
 import Footer from "./components/Footer/Footer";
 
 export default function App() {
-  const [loaded, setLoaded] = useState(false);
+  // Play the intro once per browser session; skip it for reduced-motion users.
+  const [loaded, setLoaded] = useState(
+    () =>
+      sessionStorage.getItem("introSeen") === "1" ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  );
+  const finishIntro = () => {
+    sessionStorage.setItem("introSeen", "1");
+    setLoaded(true);
+  };
 
   return (
     <>
-      {!loaded && <LoadingScreen onComplete={() => setLoaded(true)} />}
+      {!loaded && <LoadingScreen onComplete={finishIntro} />}
       <Nav />
       <Hero />
       <About />

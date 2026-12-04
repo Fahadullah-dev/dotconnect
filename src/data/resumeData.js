@@ -1,19 +1,20 @@
 export const profile = {
   name: "Fahadullah Ahamedullah",
-  title: "Final Year AI & Computer Science Student",
+  title: "Junior AI Engineer at INNOWORK",
   location: "Dubai, UAE",
   phone: "+971 55 317 7855",
   email: "fahadullah269@gmail.com",
-  linkedin: "linkedin.com/in/a-fahadullah",
+  linkedin: "https://www.linkedin.com/in/a-fahadullah/",
+  github: "https://github.com/Fahadullah-dev",
   summary:
-    "Final year IT student at Murdoch University Dubai, majoring in Artificial Intelligence and Computer Science. Project work spans AI-driven exoplanet classification, emotion-driven image synthesis, and an award-winning green building AI solution recognised at the Dubai AI Festival. Professional experience includes RAG-based chatbot development and frontend engineering at Innowork, and peer tutoring in C programming at Murdoch University."
+    "AI & Computer Science graduate (Murdoch University Dubai, 2026) building MCP servers and agentic AI workflows for capacity building and workforce intelligence platforms at INNOWORK. Project work spans an exoplanet classifier, an emotion-driven mood board generator, open-source developer tooling, and an award-winning green building AI solution recognised at the Dubai AI Festival. AWS Certified AI Practitioner."
 };
 
 export const education = {
   degree: "Bachelor of Information Technology, Artificial Intelligence & Computer Science",
   school: "Murdoch University Dubai",
-  years: "2023 to Present",
-  grad: "Expected Graduation: August 2026",
+  years: "Sep 2023 to Aug 2026",
+  grad: "Graduated",
   coursework: [
     "Machine Learning",
     "Artificial Intelligence and Intelligent Agents",
@@ -33,13 +34,24 @@ export const skills = {
 
 export const experience = [
   {
-    company: "Innowork",
-    role: "Intern",
+    company: "INNOWORK",
+    role: "Junior AI Engineer",
+    location: "Dubai, UAE",
+    period: "Sep 2026 - Present",
+    points: [
+      "Build AI-powered tools, including MCP servers and agentic AI workflows, that extend INNOWORK's capacity building and workforce intelligence platforms.",
+      "Meet clients in Dubai to capture AI enablement requirements, translating workforce planning, skills development and talent analytics needs into technical specifications.",
+      "Collaborate with cross-functional teams across India and the UAE through shared sprints, code reviews and clear handoffs."
+    ]
+  },
+  {
+    company: "INNOWORK",
+    role: "AI Intern",
     location: "Remote",
     period: "Sep 2024 - Dec 2025",
     points: [
       "Redesigned and debugged frontend components across the product using browser DevTools and GenAI-assisted code review, cutting frontend-related overhead by approximately 30%.",
-      "Contributed to building conversational AI chatbots using Retrieval-Augmented Generation (RAG), enabling context-aware user queries."
+      "Contributed to conversational AI chatbots built on Retrieval-Augmented Generation (RAG), and supported testing and refinement of responses for relevance and accuracy."
     ]
   },
   {
@@ -55,6 +67,13 @@ export const experience = [
 ];
 
 export const projects = [
+  {
+    title: "flakelens — Local-First Flaky Test Detector",
+    stack: "Python, pytest plugin, MCP Server, Statistics",
+    description:
+      "Open-source tool that finds flaky tests from JUnit XML or TAP history using a Wilson score confidence interval instead of naive failure counts. Runs entirely locally as a pytest plugin, an MCP server, or a Python library — no CI vendor or account needed.",
+    link: "https://github.com/Fahadullah-dev/flakelens"
+  },
   {
     title: "Lumina — AI-Driven Exoplanet Classification",
     stack: "Python, PyTorch, MLP, NASA KOI Data",

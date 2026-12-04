@@ -7,9 +7,9 @@ export default function Experience() {
       <span className="eyebrow">Track Record</span>
       <h2>Experience</h2>
       {experience.map((job) => (
-        <div key={job.company} className="job">
+        <div key={`${job.role}-${job.company}`} className="job">
           <div className="job-head">
-            <h3>{job.role} — {job.company}</h3>
+            <h3>{job.role} — {job.company} <span className="job-loc">· {job.location}</span></h3>
             <span className="job-period">{job.period}</span>
           </div>
           <ul>
